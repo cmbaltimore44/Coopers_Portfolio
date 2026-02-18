@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <title>Contact | Cooper Baltimore</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <strong class="page_title">Cooper Baltimore</strong>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+        </nav>
+    </header>
+
+    <main class="contact-page">
+        <section class="contact-intro">
+            <h1>Get In Touch</h1>
+            <p>I am currently seeking software engineering internships for Summer 2026.</p>
+        </section>
+
+        <div class="contact-container">
+            <aside class="contact-info">
+                <h3>Contact Details</h3>
+                <ul>
+                    <li><strong>Email:</strong> cmbaltimore@icloud.com</li>
+                    <li><strong>Location:</strong> St. Louis, MO / Columbus, OH</li>
+                    <li><strong>Links:</strong>
+                        <a href="https://github.com/cmbaltimore44" target="_blank">GitHub</a> |
+                        <a href="https://www.linkedin.com/in/cooper-baltimore-7168b9321/" target="_blank">LinkedIn</a>
+                    </li>
+                </ul>
+            </aside>
+
+            <section class="form-section">
+                <form id="contact-form" method="post">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="email@example.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <select id="subject" name="subject">
+                            <option value="internship">Internship Inquiry</option>
+                            <option value="project">Project Collaboration</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="How can I help you?"
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" id="submit-btn">Send Message</button>
+                </form>
+                <div id="form-feedback" style="display:none;">
+                    <p>Thank you! Your message has been "sent" (simulated).</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Cooper Baltimore | <a href="index.html">Back to Home</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
